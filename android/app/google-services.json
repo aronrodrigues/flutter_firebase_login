@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "921101307547",
+    "project_id": "flutter-firebase-login-7a20e",
+    "storage_bucket": "flutter-firebase-login-7a20e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921101307547:android:31cfef39ec989fce9b803e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase_login"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "921101307547-v643fv8d1e6cv6lksls3te3272m1bgl7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlp_gv0oidrICgBurEUXTMtLqSxskwF2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "921101307547-v643fv8d1e6cv6lksls3te3272m1bgl7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

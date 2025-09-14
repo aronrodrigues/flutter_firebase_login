@@ -1,0 +1,10 @@
+name: form_inputs
+description: Dart package which manages form inputs.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  formz: ^0.8.0
